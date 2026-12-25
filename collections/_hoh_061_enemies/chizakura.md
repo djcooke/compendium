@@ -15,7 +15,7 @@ vulnerabilities:
   heavy: false
   sleep: true
   slow: true
-  stun: false
+  stun: true
 abilities:
   - name: 'Creeping Ivy'
     potency: 750
